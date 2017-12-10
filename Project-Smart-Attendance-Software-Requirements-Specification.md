@@ -123,7 +123,7 @@ The operations that the student can perform are shown by the mobile application 
 4. Students can two type of check-in. <br>
 4.1 Students can select regular or secure mode.<br> 
 4.2 If students select regular mode , students can check-in through notification. <br>
-4.3 If students select secure mode , students must sending photo for secure check-in.<br>. 
+4.3 If students select secure mode , students must sending photo for secure check-in.<br> 
 4.4 The students phones bluetooth’s should be open for check-in. <br>
 5.Students could  list their attendance. <br>
 6.Adminstrator could update mobile application. <br>
