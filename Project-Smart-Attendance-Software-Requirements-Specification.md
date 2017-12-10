@@ -107,7 +107,7 @@ There are no external communications interface requirements.<br>
  
  
 **Diagram :**<br>
-![](https://hizliresim.com/kX5r9A)
+![](https://i.hizliresim.com/kX5r9A.jpg)
  
  
 _Figure 2 Mobile Application Use Case_ <br>
