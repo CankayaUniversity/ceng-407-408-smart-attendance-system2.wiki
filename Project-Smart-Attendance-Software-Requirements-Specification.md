@@ -37,12 +37,7 @@ The Smart Attendance System aims to be a system of documenting student participa
 Today, although technology is advancing day by day, traditional techniques are being continued in some areas. This often leads to material and moral negative consequences. Nowadays, most of universities students are required to attend classes. However, in order to document this participation, students usually sign every course they attend. In a further method, the number of participants and the number of participants is determined by the instructor who teaches. This situation causes both loss of time and leads to some human errors. Therefore we developed a smart attendance system on the grounds that a technology should be developed so that students and instructors would not suffer from such situations. The basic building block of this system is almost all of the smartphones available to students. Secondly, the bluetooth low energy devices will be installed in the classrooms. There are many types of these devices. However, for security reasons, we chose the Ibeacon device, which we found to be successful in terms of price and performance. This device will be placed in the classroom. Students will check in to certify that they are there when they enter the classrooms. It is enough for smart devices to have Bluetooth turned on. Students will be able to certify their personal information through their application in the course of their registration. In addition, the teaching staff will be able to see the number of attendance at the lectures and the information of the participating students whenever they want. The lecturers will be able to add semester courses and view attendance in classes by logging in to the web application through personal information. We believe that the material and spiritual return of these technologies to schools will be positive. <br>
  
 **1.3 References**<br>
-Term 
-Definition 
-Participant 
-The user who interacts with the mobile application or web application. Generally students and teachers 
-Stakeholder 
-Any person who has contribution in the project 
+![](https://i.hizliresim.com/bLP8zn.jpg)
  
  
  
@@ -107,8 +102,8 @@ There are no external communications interface requirements.<br>
  
  
 **Diagram :**<br>
-![](https://i.hizliresim.com/bLP8zn.jpg)
-_Figure 2 MobileApplication Use Case _<br><br>
+![](https://i.hizliresim.com/EyjlvD.jpg)
+_Figure 2 MobileApplication Use Case_ <br><br>
 **Brief Description:** <br>
 The operations that the student can perform are shown by the mobile application use case.Student and administrator are able to use the following function: students can use Register , Login , Check-in , List Attendance and adminstrator can use Update Mobile Application. <br>
  
