@@ -70,45 +70,47 @@ design, implementation creates a loop. This loop continues until the software ha
 **2.2.3.2** Administrator must have knowledge of software life cycle. <br>
 **2.2.3.3** Administrator must have knowledge of IOS. <br>
  
-**2.3 Product Functions **<br>
+**2.3 Product Functions**<br>
 The system is composed of three main components. The first component mobile application is designed for the use of students. The students will register for application and then login. Students will be able to access the attendance list through the web application. The second component is web application. Teachers can login to the system and then add the lessons they have opened during the semester and make the necessary arrangements. In the meantime, students and teachers can access the attendance list via web applicationThe third component, the Ibeacon device, will send a signal to the mobile application used by the students to determine the location. When the student receives a signal from the mobile application Ibeacon the document will be kept on the web application and will be available to both the students and the teacher. <br>
  
  
 _Figure 1 Components of System _<br>
  
  
-**3. REQUIREMENTS SPECIFICATION **<br>
-**3.1 External Interface Requirements **<br>
+**3. REQUIREMENTS SPECIFICATION**<br>
+**3.1 External Interface Requirements**<br>
  
-**3.1.1 User Interfaces **<br>
+**3.1.1 User Interfaces**<br>
 The first user interface will be worked on any web browser for web application and second user interface which is mobile application will be worked on IOS 11. <br>
  
  
-**3.1.2 Hardware Interfaces **<br>
+**3.1.2 Hardware Interfaces**<br>
 The smart attendance system requires Ibeacon , Iphone and any computer.<br> 
 **3.1.3 Software Interfaces **
 There are no external software interface requirements.<br> 
  
-**3.1.4Communications Interfaces **<br>
+**3.1.4Communications Interfaces**<br>
 There are no external communications interface requirements.<br> 
  
  
-**3.2 Functional Requirements **<br>
+**3.2 Functional Requirements**<br>
  
-**3.2.1 Mobile Application Use Case **<br>
+**3.2.1 Mobile Application Use Case**<br>
  
 **Use Case :** <br>
  
 * Login 
-Register 
-List Attendance 
-Regular Check-in 
-Secure Check-in 
-Update Application 
+* Register 
+* List Attendance 
+* Regular Check-in 
+* Secure Check-in 
+* Update Application 
  
  
  
-Diagram : 
+**Diagram :**
+***
+
  
  
 Figure 2 Mobile Application Use Case 
