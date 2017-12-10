@@ -1,5 +1,5 @@
-Software Requirements Specification <br>
-**Table Of Content**<br>
+**Software Requirements Specification** <br>
+# **Table Of Content**<br>
 **1.INTRODUCTION**<br>
 **1.1 Purpose**<br>
 **1.2 Product Scope**<br>
@@ -29,7 +29,7 @@ Software Requirements Specification <br>
  **3.3.5 Usability Requirements**<br>
  **3.3.6 Security Requirements**<br>
 **4.REFERENCES**<br>
-**1.Introduction**<br>
+# **1.Introduction**<br>
 **1.1 Purpose**<br>
 The Smart Attendance System aims to be a system of documenting student participation through mobile phone.The smart attendance system consist of three basic forms. These are the Ibeacon device, the mobile application and the web application. The three structures will interact with each other. Ibeacon device will send the signal to the mobile application. The signal recognized by the mobile application will be interpreted and the web application will send relevant information and the process will be completed in this way. <br>
  
@@ -46,7 +46,7 @@ Any person who has contribution in the project
  
  
  
-**2.Overal Description**<br>
+# **2.Overal Description**<br>
 **2.1 Product Perspective**<br>
 The Smart attendance system can be thought of as a program that basically detects the location. However, it is now known that many systems utilize location determination. This and similar systems are used in many areas. such as parking system or product location detection system. This idea has been tried to be used in schools. Similar systems have been made with diverse devices, but has not been achieved common use. <br>
 **2.1.1. Development Methodology**<br>
@@ -76,16 +76,15 @@ The system is composed of three main components. The first component mobile appl
 _Figure 1 Components of System _<br>
  
  
-**3. REQUIREMENTS SPECIFICATION**<br>
+# **3. REQUIREMENTS SPECIFICATION**<br>
 **3.1 External Interface Requirements**<br>
  
 **3.1.1 User Interfaces**<br>
 The first user interface will be worked on any web browser for web application and second user interface which is mobile application will be worked on IOS 11. <br>
- 
- 
+  
 **3.1.2 Hardware Interfaces**<br>
 The smart attendance system requires Ibeacon , Iphone and any computer.<br> 
-**3.1.3 Software Interfaces **
+**3.1.3 Software Interfaces**
 There are no external software interface requirements.<br> 
  
 **3.1.4Communications Interfaces**<br>
@@ -193,6 +192,6 @@ The web application will be easily detectable by any user. The user will be able
 **3.3.6 Security Requirements**<br>
 Mobile application users will be registered on the system with personal information. This information will be closed to end users. The hashing method will also be used when user passwords are stored. In addition, the Ibeacon device will interact with phones in one direction. This means that the beacon device does not have access to the users' phones. Only the signal is obliged to send.Thus, there will be no problem with the security and sharing of the information of the users who are using mobile application. <br>
  
-**4. REFERENCES**<br>
+# **4. REFERENCES**<br>
 [1] International Journal of Multimedia and Ubiquitous Engineering Vol.10, No.10 (2015), pp.177-186 
  
