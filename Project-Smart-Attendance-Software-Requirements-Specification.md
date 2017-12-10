@@ -134,8 +134,8 @@ The operations that the student can perform are shown by the mobile application 
  
 **Diagram :**<br>
  
- 
-_Figure 3 Web Application Use Case _<br>
+ ![](https://i.hizliresim.com/o6Jnzm.jpg)
+_Figure 3 Web Application Use Case_<br>
 **Brief Description:** <br>
 The operations that the teacher can perform are shown by the web application use case.Teacher and adminstrator are able to use the following function: teachers can use Login , Add Course , Report Attendance and administrator can use Update Teacher Status , Add Teacher. <br>
  
