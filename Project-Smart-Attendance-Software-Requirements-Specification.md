@@ -67,8 +67,8 @@ design, implementation creates a loop. This loop continues until the software ha
 2.3 Product Functions<br>
 The system is composed of three main components. The first component mobile application is designed for the use of students. The students will register for application and then login. Students will be able to access the attendance list through the web application. The second component is web application. Teachers can login to the system and then add the lessons they have opened during the semester and make the necessary arrangements. In the meantime, students and teachers can access the attendance list via web applicationThe third component, the Ibeacon device, will send a signal to the mobile application used by the students to determine the location. When the student receives a signal from the mobile application Ibeacon the document will be kept on the web application and will be available to both the students and the teacher. <br>
  
- 
-_Figure 1 Components of System _<br>
+ ![](https://i.hizliresim.com/yzk22y.png)
+_Figure 1 Components of System_<br>
  
  
 # **3. REQUIREMENTS SPECIFICATION**<br>
