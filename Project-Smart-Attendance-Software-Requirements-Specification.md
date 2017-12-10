@@ -1,5 +1,5 @@
-****Software Requirements Specification <br>
-**Table Of Content **<br>
+Software Requirements Specification <br>
+**Table Of Content**<br>
 **1.INTRODUCTION **<br>
 **1.1 Purpose **<br>
 **1.2 Product Scope **<br>
