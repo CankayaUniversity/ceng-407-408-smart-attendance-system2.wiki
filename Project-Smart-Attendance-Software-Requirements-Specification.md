@@ -1,9 +1,9 @@
 Software Requirements Specification <br>
 **Table Of Content**<br>
-**1.INTRODUCTION **<br>
-**1.1 Purpose **<br>
-**1.2 Product Scope **<br>
-**1.3 References **<br>
+**1.INTRODUCTION**<br>
+**1.1 Purpose**<br>
+**1.2 Product Scope**<br>
+**1.3 References**<br>
 **2. OVERAL DESCRIPTION **<br>
 **2.1 Product Perspective **<br>
  **2.1.1 Development Methodology **<br>
