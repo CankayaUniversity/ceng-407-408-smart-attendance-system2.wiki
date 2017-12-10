@@ -107,10 +107,7 @@ There are no external communications interface requirements.<br>
  
  
 **Diagram :**<br>
-![](https://i.hizliresim.com/kX5r9A.jpg)
- 
- 
-_Figure 2 Mobile Application Use Case_ <br>
+![Figure 2 Mobile Application Use Case ](https://i.hizliresim.com/kX5r9A.jpg)
 **Brief Description:** <br>
 The operations that the student can perform are shown by the mobile application use case.Student and administrator are able to use the following function: students can use Register , Login , Check-in , List Attendance and adminstrator can use Update Mobile Application. <br>
  
