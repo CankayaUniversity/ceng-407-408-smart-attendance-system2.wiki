@@ -1,4 +1,4 @@
-**Software Requirements Specification** <br>
+# **Software Requirements Specification** <br>
 # **Table Of Content**<br>
 **1.INTRODUCTION**<br>
 **1.1 Purpose**<br>
@@ -54,18 +54,18 @@ We used an iterative development model to build our system. Iterative developmen
 design, implementation, test, evaluation. Four step planning, requirements, analysis 
 design, implementation creates a loop. This loop continues until the software has reached the required threshold. If these steps are completed, the test and evaluation steps can be taken. If a problem is encountered while continuing the steps, it is returned to the requirements step again. However, after the software reaches a certain degree, this cycle is exited. This model is more advantageous than the waterfall model with the return feature. In addition, we created a hybrid model by taking advantage of some features in the scrum model during the development process. In Scrum model, daily meetings are held. We have created our product development model by combining this feature of the Scrum model with the iterative model. 
 <br> 
-2.2 User Characteristic<br>
-2.2.1 Students  <br>
+**2.2 User Characteristic<br>**
+2.2.1 **Students**  <br>
 2.2.1.1 Student must be a student at Cankaya University. <br>
 2.2.1.2 Student must take the related courses in the semester. <br>
 2.2.1.3 Student must know how to use the mobile application. <br>
  
 
-2.2.2 Teachers  <br>
+2.2.2 **Teachers**  <br>
 2.2.2.1Teacher must be a lecturer at Cankaya University.<br> 
 2.2.2.2 Teacher must give the related courses in the semester. <br>
 2.2.2.3 Teacher must know how to use the web application. <br>
-2.2.3 Administrator <br>
+2.2.3 **Administrator** <br>
 2.2.3.1 Administrator must be employee at Cankaya University. <br>
 2.2.3.2 Administrator must have knowledge of software life cycle. <br>
 2.2.3.3 Administrator must have knowledge of IOS. <br>
