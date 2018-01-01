@@ -156,12 +156,12 @@ Figure 2 Activity Diagram of Mobile Application
 
 ![ ](https://s14.postimg.org/e8h6uotbl/image.png)
            
-
+Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must register mobile applications and user can login and display menu. User can select options check-in or list attendance. If user select check-in, user has two options for check-in, regular check-in or secure check-in. However, user can check-in through iBeacon. Finally, user can logout. <br>
 Figure 3 Activity Diagram of Web Application
 
 
 
-Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must register mobile applications and user can login and display menu. User can select options check-in or list attendance. If user select check-in, user has two options for check-in, regular check-in or secure check-in. However, user can check-in through iBeacon. Finally, user can logout. 
+ 
 Figure 3 shows activity diagram of web application. Firstly, user who are he or she can login the web application and display menu. User can select options add course or report attendance. Finally, user can logout.
 
 
