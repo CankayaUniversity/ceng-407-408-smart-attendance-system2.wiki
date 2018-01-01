@@ -48,7 +48,7 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 **3.1.4   Administrator Design**               
 **4.REFERENCES<br>**
 # 1.	 Introduction 
- 1.1	Purpose 
+**1.1Purpose <br>**
 This software design document contains details of the smart attendance system project.
 
 The target audience is teachers and students. Smart attendance system allows students to record their knowledge via phone. This project will provide teachers and students with time-saving opportunities in the lessons. The recorded data is more secure than the traditional methods because the external intervention will be closed.
