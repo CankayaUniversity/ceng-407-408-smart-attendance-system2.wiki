@@ -25,28 +25,28 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 
  <br>
 
-1.	INTRODUCTION<br>
-1.1	Purpose<br>
-1.2	Scope<br>
-1.3	Glossary<br>
-1.4	Overview of Document<br>
-1.5	Motivation<br>
-2.	ARCHITECTURE DESIGN<br>
-2.1	Smart Attendance System Design Approach<br>
-2.1.1	Class Diagram<br>
-2.2	Architecture Design of Smart Attendance System<br>
-2.2.1	Profile Management<br>
-2.2.2	Options Menu<br>
-	2.2.2.1  Mobile Application Options Menu<br>
-	2.2.2.2  Web Application Options Menu<br>
-2.3	Activity Diagram<br>
-3.	USE CASE REALIZATIONS<br>
-3.1	Brief Description of Figure 6<br>
-3.1.1	GUI Design              
-3.1.2	Mobile Application Design                
-3.1.3	Web Application Design  <br>
-3.1.4   Administrator Design               
-4.REFERENCES<br>
+**1.	INTRODUCTION<br>**
+**1.1	Purpose<br>**
+**1.2	Scope<br>**
+**1.3	Glossary<br>**
+**1.4	Overview of Document<br>**
+**1.5	Motivation<br>**
+**2.	ARCHITECTURE DESIGN<br>**
+**2.1	Smart Attendance System Design Approach<br>**
+**2.1.1	Class Diagram<br>**
+**2.2	Architecture Design of Smart Attendance System<br>**
+**2.2.1	Profile Management<br>**
+**2.2.2	Options Menu<br>**
+	**2.2.2.1  Mobile Application Options Menu<br>**
+	**2.2.2.2  Web Application Options Menu<br>**
+**2.3	Activity Diagram<br>**
+**3.	USE CASE REALIZATIONS<br>**
+**3.1	Brief Description of Figure 6<br>**
+**3.1.1	GUI Design              **
+**3.1.2	Mobile Application Design                **
+**3.1.3	Web Application Design  <br>**
+**3.1.4   Administrator Design               **
+**4.REFERENCES<br>**
 # ⦁	INTRODUCTION 
 # ⦁	Purpose 
 This software design document contains details of the smart attendance system project.
