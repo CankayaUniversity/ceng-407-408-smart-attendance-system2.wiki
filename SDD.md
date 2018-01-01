@@ -84,21 +84,21 @@ In the final chapter, section 3, there is a block diagram of the system which ha
 **1.5 Motivation<br>**
 
 As computer students, we are interested in web and mobile application development areas. As a group, we took web application development lessons and swift language lessons. We received information about iBeacon within the scope of our project. Thus, we have acquired the necessary information to improve the system.
-# ⦁	ARCHITECTURE DESIGN
+# 2.	Architecture Design
 
-# ⦁	Smart Attendance System Design Approach
+**2.1 Smart Attendance System Design Approach<br>**
  We used the iterative development model to develop the Smart Attendance System project. The iterative development model begins with the completion of the overall design of the system. Each subsystem is then designed. The process cycle of the software life cycle comes in six steps. These steps are planning, requirements, analysis design, implementation, testing, maintenance. Planning, requirements, analysis design and implementation steps are repeated until the project reaches the desired level. Once these steps are completed, the test and maintenance steps can be taken. If any problems are encountered during the software development process, you can go back to the previous steps. This model is more advantageous than the waterfall model due to its ability to return. We also integrated the daily meeting feature applied in the scrum model into our own model. By combining the iterative model with the scrum model, we have created a hybrid product development model.
 
-#  ⦁	Class Diagram
+**2.1.1 Class Diagram<br>**
 
  ![ ](https://s14.postimg.org/kxnqacjox/image.png)
 Figure 1 Class Diagram of Smart Attendance System
 
 Figure 1 shows the classes of the smart attendance system and the connections between these classes. The actor represents all users who use the class system. The student represents the people who can use the system through the class mobile application. The teacher represents the people who can use the system through the class web application. The Admin class represents people who have authority over both the mobile application and the web application. Web application class represents the mobile application class user interface. Room class represents classrooms registered in the system. Course class represents lessons that are registered in the system or added to the system by the teacher. Section class represents the time information of the courses registered in the system. The iBeacon class represents the signals to go to mobile application. The attendance class represents attendance information on the system.
 
-# ⦁	Architecture Design of Smart Attendance System
+**2.2 Architecture Design of Smart Attendance System<br>**
 
-# ⦁	Profile Management
+**2.2.1 Profile Management<br>**
 
 Summary: This system is used by teachers, student and admin. Users who are students can login, register and exit from the system. Users who are teachers can login and logout from the system. In addition to this, admin can add teacher and update teacher status to the login system.
 
@@ -118,9 +118,9 @@ Post Conditions: None
 
 Priority: High
 
-⦁	Options Menu
+**2.1.2 Options Menu<br>**
 
-#	2.2.2.1 Mobile Application Options Menu
+**2.1.2.1 Mobile Application Options Menu<br>**
 
 Summary: Student can select regular check-in or secure check-in. In addition, student can list attendance.
 Actor: Student
@@ -139,7 +139,7 @@ Post Conditions: Must be signaled by iBeacon for check-in.
 
 Priority: High
 
-# 2.2.2.2 Web Application Options Menu
+**2.1.2.2 Web Application Options Menu<br>**
 
 Summary: Teacher can add courses and can report attendance.
 
@@ -161,7 +161,7 @@ Priority: Medium
 
 
 
-# 2.3 Activity Diagram
+**2.3 Activity Diagram<br>**
 
 ![ ](https://s14.postimg.org/hs34kkw29/image.png)
  
@@ -176,7 +176,7 @@ Figure 2 shows activity diagram of mobile applications. Firstly, user who are he
 Figure 3 shows activity diagram of web application. Firstly, user who are he or she can login the web application and display menu. User can select options add course or report attendance. Finally, user can logout.
 
 
-# ⦁	USE CASE REALIZATIONS
+# 3.	Use Case Realizations 
 
 # Smart Attendance System Project
 ![ ](https://s14.postimg.org/8lktwu0z5/image.png)
