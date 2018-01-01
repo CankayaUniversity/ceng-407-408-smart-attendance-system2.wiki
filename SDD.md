@@ -60,7 +60,7 @@ The third part of the smart attendance system is the iBeacon device. The iBeacon
 The student who wishes to document the absentee status must be within the coverage area of the iBeacon device. So the signal from the iBeacon device will interact with the mobile application. The phone will be notified after certain conditions have occurred. The student will complete the transaction by approving the notification. The recording of the learner is sent to the web application through the json file. In the web application, the teacher can view this recording. The life cycle of the system is progressing in this way.
 
 ⦁	Glossary
-![](https://postimg.org/image/w8lskzw19/)
+![ ](https://s14.postimg.org/sc8gp0b1t/image.png)
 
 
 ⦁	Overview of Document
