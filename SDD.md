@@ -91,15 +91,14 @@ Summary: This system is used by teachers, student and admin. Users who are stude
 
 Actor: Teachers, student, admin.
 
-Precondition: Users must run the mobile application or web application.
+Precondition: Users must run the mobile application or web application.<br>
 
-Basic Sequence:
-⦁	User who are student must register if s/he doesn’t have an account.
-⦁	User shall login to the mobile application or web application by entering his/her e-mail and password.
-⦁	Admin can add a teacher account from admin menu.
-⦁	Admin can update a teacher account which is registered recently by changing teacher status from admin menu.
-⦁	User can logout from the mobile application or web application by selecting logout button.
-
+Basic Sequence:<br>
+⦁	User who are student must register if s/he doesn’t have an account.<br>
+⦁	User shall login to the mobile application or web application by entering his/her e-mail and password.<br>
+⦁	Admin can add a teacher account from admin menu.<br>
+⦁	Admin can update a teacher account which is registered recently by changing teacher status from admin menu.<br>
+⦁	User can logout from the mobile application or web application by selecting logout button.<br>
 Exception: Database connection can be failed.
 
 Post Conditions: None
@@ -113,13 +112,13 @@ Priority: High
 Summary: Student can select regular check-in or secure check-in. In addition, student can list attendance.
 Actor: Student
 
-Precondition: Student must be logged in mobile application and have selected options button
+Precondition: Student must be logged in mobile application and have selected options button<br>
 
-Basic Sequence:
-⦁	Student can regular check-in by selecting check-in button.
-⦁	Student can secure check-in by selecting check-in button.
-⦁	Student can list your attendance by selecting list attendance button.
-⦁	Participant can logout from the mobile application by selecting logout button.
+Basic Sequence:<br>
+⦁	Student can regular check-in by selecting check-in button.<br>
+⦁	Student can secure check-in by selecting check-in button.<br>
+⦁	Student can list your attendance by selecting list attendance button.<br>
+⦁	Participant can logout from the mobile application by selecting logout button.<br>
 
 Exception: iBeacon failed to send signal.
 
