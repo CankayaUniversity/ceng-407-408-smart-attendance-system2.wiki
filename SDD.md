@@ -43,7 +43,7 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 3.	USE CASE REALIZATIONS<br>
 3.1	Brief Description of Figure 6<br>
 3.1.1	GUI Design              
-3.1.2	Mobile Application Design   <br>             
+3.1.2	Mobile Application Design                
 3.1.3	Web Application Design  <br>
 3.1.4   Administrator Design               
 4.REFERENCES<br>
