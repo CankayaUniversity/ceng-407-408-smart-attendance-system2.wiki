@@ -41,7 +41,7 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 	**2.2.2.2  Web Application Options Menu<br>**
 **2.3	Activity Diagram<br>**
 **3.	USE CASE REALIZATIONS<br>**
-**3.1	Brief Description of Figure 6<br>**
+**3.1	Brief Description of Figure 4<br>**
 **3.1.1	GUI Design**              
 **3.1.2	Mobile Application Design**                
 **3.1.3	Web Application Design  <br>**
@@ -184,9 +184,9 @@ Figure 3 shows activity diagram of web application. Firstly, user who are he or 
 Figure 4 Project Components of Attendance System
 
 
-**3.1 Brief Description of Figure 6<br>**
+**3.1 Brief Description of Figure 4<br>**
 
-The components of the Smart attendance system are shown in Figure 3. All subsystems designed for the system are included in the block diagram. The system has 4 main components.
+The components of the Smart attendance system are shown in Figure 4. All subsystems designed for the system are included in the block diagram. The system has 4 main components.
 
 **3.1.1	GUI Design<br>**
 
