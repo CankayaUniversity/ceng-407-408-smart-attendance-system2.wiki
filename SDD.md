@@ -168,6 +168,7 @@ Figure 3 shows activity diagram of web application. Firstly, user who are he or 
 # ⦁	USE CASE REALIZATIONS
 
 # Smart Attendance System Project
+![ ](https://s14.postimg.org/8lktwu0z5/image.png)
  
 Figure 4 Project Components of Attendance System
 
