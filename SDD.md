@@ -23,15 +23,15 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 
 # Table of Contents
 
-List of Figure <br>
+ <br>
 
-1.	INTRODUCTION
-1.1	Purpose
-1.2	Scope
-1.3	Glossary
-1.4	Overview of Document
-1.5	Motivation
-2.	ARCHITECTURE DESIGN
+1.	INTRODUCTION<br>
+1.1	Purpose<br>
+1.2	Scope<br>
+1.3	Glossary<br>
+1.4	Overview of Document<br>
+1.5	Motivation<br>
+2.	ARCHITECTURE DESIGN<br>
 2.1	Smart Attendance System Design Approach
 2.1.1	Class Diagram
 2.2	Architecture Design of Smart Attendance System
