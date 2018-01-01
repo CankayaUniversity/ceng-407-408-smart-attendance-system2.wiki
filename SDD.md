@@ -150,7 +150,7 @@ Priority: Medium
 
 # 2.3 Activity Diagram
 
-https://s14.postimg.org/hs34kkw29/image.png
+![ ](https://s14.postimg.org/hs34kkw29/image.png)
  
 Figure 2 Activity Diagram of Mobile Application
 
