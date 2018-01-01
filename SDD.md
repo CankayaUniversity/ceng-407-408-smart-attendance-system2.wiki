@@ -184,25 +184,25 @@ Figure 3 shows activity diagram of web application. Firstly, user who are he or 
 Figure 4 Project Components of Attendance System
 
 
-# 3.1	Brief Description of Figure 6
+**3.1 Brief Description of Figure 6<br>**
 
 The components of the Smart attendance system are shown in Figure 3. All subsystems designed for the system are included in the block diagram. The system has 4 main components.
 
-# 3.1.1	GUI Design
+**3.1.1	GUI Design<br>**
 
 GUI design is responsible for communication between system and actors. For actors who use mobile app, MainPage is a start page. In addition, these actors can access the operations they can do with the option of operations. For actors using a web application, homepage is a start page. Similarly, these actors can access operations that they can do with the option of operations.
 
 
 
-# 3.1.2	Mobile Application Design
+**3.1.2	Mobile Application Design<br>**
 
 Mobile application design includes signal control system and information sending system. This allows the mobile application to run smoothly with subsystems.
 
-# 3.1.3	Web Application Design
+**3.1.3	Web Application Design<br>**
 
 Web application design include taking information system. Through this subsystem, the web application communicates with the mobile application.
 
-# 3.1.4	Administrator Design
+**3.1.4	Administrator Design<br>**
 
 Administrator Design include the system control module and the system update module. The system control module allows administrators to view errors via the error control module. In addition, the administrator gives the authority to add teachers to the system and update the teacher status through the teacher control module. The second subsystem of the system is the update module. The administrator can update the mobile application and web application via this module.
 
