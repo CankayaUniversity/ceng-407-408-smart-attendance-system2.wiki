@@ -106,13 +106,7 @@ Post Conditions: None
 
 Priority: High
 
-
-
-
-
-
-
-# ⦁	Options Menu
+⦁	Options Menu
 
 #	2.2.2.1 Mobile Application Options Menu
 
