@@ -118,9 +118,9 @@ Post Conditions: None
 
 Priority: High
 
-**2.1.2 Options Menu<br>**
+**2.2.2 Options Menu<br>**
 
-**2.1.2.1 Mobile Application Options Menu<br>**
+**2.2.2.1 Mobile Application Options Menu<br>**
 
 Summary: Student can select regular check-in or secure check-in. In addition, student can list attendance.
 Actor: Student
@@ -139,7 +139,7 @@ Post Conditions: Must be signaled by iBeacon for check-in.
 
 Priority: High
 
-**2.1.2.2 Web Application Options Menu<br>**
+**2.2.2.2 Web Application Options Menu<br>**
 
 Summary: Teacher can add courses and can report attendance.
 
