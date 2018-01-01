@@ -115,7 +115,7 @@ Priority: High
 
 # ⦁	Options Menu
 
-	2.2.2.1 Mobile Application Options Menu
+#	2.2.2.1 Mobile Application Options Menu
 
 Summary: Student can select regular check-in or secure check-in. In addition, student can list attendance.
 Actor: Student
@@ -209,7 +209,7 @@ Web application design include taking information system. Through this subsystem
 
 Administrator Design include the system control module and the system update module. The system control module allows administrators to view errors via the error control module. In addition, the administrator gives the authority to add teachers to the system and update the teacher status through the teacher control module. The second subsystem of the system is the update module. The administrator can update the mobile application and web application via this module.
 
-#⦁	REFERENCES
+# ⦁	REFERENCES
 
 ⦁	‘Getting Started with iBeacon’, developer.apple.com,2014. [Online]. Available: https://developer.apple.com/ibeacon/Getting-Started-with-iBeacon.pdf. [Accessed: 31-October-2017].
 ⦁	International Journal of Multimedia and Ubiquitous Engineering Vol.10, No.10 (2015), pp.177-186
