@@ -47,7 +47,7 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 **3.1.3	Web Application Design  <br>**
 **3.1.4   Administrator Design**               
 **4.REFERENCES<br>**
-# ⦁	INTRODUCTION 
+# 1.	INTRODUCTION 
 # ⦁	Purpose 
 This software design document contains details of the smart attendance system project.
 
