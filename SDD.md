@@ -28,12 +28,12 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 
 # Table of Contents
 
-List of Figures
+List of Figure <br>
 
-Figure 1 Class Diagram of Smart Attendance System
-Figure 2 Activity Diagram of Mobile Application
-Figure 3 Activity Diagram of Web Application
-Figure 4 Project Components of Attendance System
+Figure 1 Class Diagram of Smart Attendance System <br>
+Figure 2 Activity Diagram of Mobile Application <br>
+Figure 3 Activity Diagram of Web Application <br>
+Figure 4 Project Components of Attendance System <br>
 # ⦁	INTRODUCTION
 # ⦁	Purpose
 This software design document contains details of the smart attendance system project.
