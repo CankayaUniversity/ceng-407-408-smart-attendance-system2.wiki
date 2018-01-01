@@ -1,8 +1,3 @@
-# ÇANKAYA UNIVERSITY
-
-
-
-
 
 
 
