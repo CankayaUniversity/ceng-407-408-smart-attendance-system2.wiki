@@ -132,12 +132,12 @@ Summary: Teacher can add courses and can report attendance.
 
 Actor: Teacher
 
-Precondition: Teacher must be logged in web application and have selected options button.
+Precondition: Teacher must be logged in web application and have selected options button.<br>
  
-Basic Sequence:
-⦁	Teacher can add courses by selecting add courses button.
-⦁	Teacher can report attendance by selecting report attendance button.
-⦁	Teacher can logout from the web application by selecting logout button.
+Basic Sequence:<br>
+⦁	Teacher can add courses by selecting add courses button.<br>
+⦁	Teacher can report attendance by selecting report attendance button.<br>
+⦁	Teacher can logout from the web application by selecting logout button.<br>
 
 Exception: Database connection can be failed.
 
