@@ -48,7 +48,7 @@ Berkay Çınar 201211014 - Merve Çınar 201211015 - Muhammed Taşkın 201211049
 **3.1.4   Administrator Design**               
 **4.REFERENCES<br>**
 # 1.	 Introduction 
-**1.1Purpose <br>**
+**1.1 Purpose <br>**
 This software design document contains details of the smart attendance system project.
 
 The target audience is teachers and students. Smart attendance system allows students to record their knowledge via phone. This project will provide teachers and students with time-saving opportunities in the lessons. The recorded data is more secure than the traditional methods because the external intervention will be closed.
@@ -60,7 +60,7 @@ this report is written to provide a better understanding of the project. this SD
 
  	
 
-# ⦁	Scope
+**1.2 Scope<br>**
 
 This document will describe the design of the smart attendance system project.
  The project consists of three basic parts. The first part will be used to certify that users are in classrooms via mobile application. The mobile app is designed for use by students only. Through this application, students will be able to record which classroom they are in at what time. The mobile application will be developed using swift language. The mobile app will work on iOS 11 and above.
@@ -72,16 +72,16 @@ The third part of the smart attendance system is the iBeacon device. The iBeacon
 
 The student who wishes to document the absentee status must be within the coverage area of the iBeacon device. So the signal from the iBeacon device will interact with the mobile application. The phone will be notified after certain conditions have occurred. The student will complete the transaction by approving the notification. The recording of the learner is sent to the web application through the json file. In the web application, the teacher can view this recording. The life cycle of the system is progressing in this way.
 
-# ⦁	Glossary
+**1.3 Glossary<br>**
 ![ ](https://s14.postimg.org/sc8gp0b1t/image.png)
 
 
-# ⦁	Overview of Document
+**1.4 Overview of Document<br>**
 
 The contents of the remaining sections are as listed. Chapter 2 describes the project development part of the architectural design of the system. It also includes the class diagram actors, exceptions, basic arrays, priorities and prerequisites. Also in this section is the activity diagram of the system.
 In the final chapter, section 3, there is a block diagram of the system which has been documented according to the usage conditions in the software requirement specifications document. In addition, this diagram is briefly explained.
 
-# ⦁	Motivation
+**1.5 Motivation<br>**
 
 As computer students, we are interested in web and mobile application development areas. As a group, we took web application development lessons and swift language lessons. We received information about iBeacon within the scope of our project. Thus, we have acquired the necessary information to improve the system.
 # ⦁	ARCHITECTURE DESIGN
