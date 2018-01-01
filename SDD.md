@@ -6,7 +6,7 @@
 
 
 
-# ### Software Design Document
+# Software Design Document
 
 
 # Project Smart Attendance Tracking and Monitoring System using BLE Beacon
@@ -60,14 +60,8 @@ The third part of the smart attendance system is the iBeacon device. The iBeacon
 The student who wishes to document the absentee status must be within the coverage area of the iBeacon device. So the signal from the iBeacon device will interact with the mobile application. The phone will be notified after certain conditions have occurred. The student will complete the transaction by approving the notification. The recording of the learner is sent to the web application through the json file. In the web application, the teacher can view this recording. The life cycle of the system is progressing in this way.
 
 ⦁	Glossary
-![](https://ibb.co/fCcg6b)
-Term	Definition
-UML DIAGRAM	It is a modelling language which is used in Software Engineering.
-BLOCK DIAGRAM	Schema type in which system components are displayed in blocks.
+![](https://postimg.org/image/w8lskzw19/)
 
-        iBeacon	The device that sends Bluetooth signals with low energy.
-SDD	Software Design Document.
-Participant	The user who interacts with the mobile application or web application. Generally, students and teachers.
 
 ⦁	Overview of Document
 
