@@ -34,8 +34,8 @@ Figure 1 Class Diagram of Smart Attendance System <br>
 Figure 2 Activity Diagram of Mobile Application <br>
 Figure 3 Activity Diagram of Web Application <br>
 Figure 4 Project Components of Attendance System <br>
-# ⦁	INTRODUCTION
-# ⦁	Purpose
+# ⦁	INTRODUCTION 
+# ⦁	Purpose 
 This software design document contains details of the smart attendance system project.
 
 The target audience is teachers and students. Smart attendance system allows students to record their knowledge via phone. This project will provide teachers and students with time-saving opportunities in the lessons. The recorded data is more secure than the traditional methods because the external intervention will be closed.
