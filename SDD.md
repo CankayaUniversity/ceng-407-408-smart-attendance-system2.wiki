@@ -79,7 +79,7 @@ As computer students, we are interested in web and mobile application developmen
 
 #  ⦁	Class Diagram
 
- 
+ ![ ](https://s14.postimg.org/kxnqacjox/image.png)
 Figure 1 Class Diagram of Smart Attendance System
 
 Figure 1 shows the classes of the smart attendance system and the connections between these classes. The actor represents all users who use the class system. The student represents the people who can use the system through the class mobile application. The teacher represents the people who can use the system through the class web application. The Admin class represents people who have authority over both the mobile application and the web application. Web application class represents the mobile application class user interface. Room class represents classrooms registered in the system. Course class represents lessons that are registered in the system or added to the system by the teacher. Section class represents the time information of the courses registered in the system. The iBeacon class represents the signals to go to mobile application. The attendance class represents attendance information on the system.
