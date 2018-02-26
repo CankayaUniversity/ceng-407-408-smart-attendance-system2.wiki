@@ -89,6 +89,8 @@ As computer students, we are interested in web and mobile application developmen
 **2.1 Smart Attendance System Design Approach<br>**
  We used the iterative development model to develop the Smart Attendance System project. The iterative development model begins with the completion of the overall design of the system. Each subsystem is then designed. The process cycle of the software life cycle comes in six steps. These steps are planning, requirements, analysis design, implementation, testing, maintenance. Planning, requirements, analysis design and implementation steps are repeated until the project reaches the desired level. Once these steps are completed, the test and maintenance steps can be taken. If any problems are encountered during the software development process, you can go back to the previous steps. This model is more advantageous than the waterfall model due to its ability to return. We also integrated the daily meeting feature applied in the scrum model into our own model. By combining the iterative model with the scrum model, we have created a hybrid product development model.
 
+![](https://i.hizliresim.com/lOQ4JJ.jpg)
+
 **2.1.1 Class Diagram<br>**
 
  ![ ](https://s14.postimg.org/kxnqacjox/image.png)
