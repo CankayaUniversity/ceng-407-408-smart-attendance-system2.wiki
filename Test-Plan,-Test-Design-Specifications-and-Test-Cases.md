@@ -153,7 +153,7 @@ The participant can logout the mobile application through logout button.<br>
 
 
 5.1.2 Test Cases<br>
-![]([![image](https://i.hizliresim.com/nOaVAg.jpg)](https://hizliresim.com/nOaVAg))
+![](https://hizliresim.com/nOaVAg)
 
 
  
