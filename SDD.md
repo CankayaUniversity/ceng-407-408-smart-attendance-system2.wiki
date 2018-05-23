@@ -89,7 +89,6 @@ As computer students, we are interested in web and mobile application developmen
 **2.1 Smart Attendance System Design Approach<br>**
  We used the iterative development model to develop the Smart Attendance System project. The iterative development model begins with the completion of the overall design of the system. Each subsystem is then designed. The process cycle of the software life cycle comes in six steps. These steps are planning, requirements, analysis design, implementation, testing, maintenance. Planning, requirements, analysis design and implementation steps are repeated until the project reaches the desired level. Once these steps are completed, the test and maintenance steps can be taken. If any problems are encountered during the software development process, you can go back to the previous steps. This model is more advantageous than the waterfall model due to its ability to return. We also integrated the daily meeting feature applied in the scrum model into our own model. By combining the iterative model with the scrum model, we have created a hybrid product development model.
 
-![](https://i.hizliresim.com/lOQ4JJ.jpg)
 
 **2.1.1 Class Diagram<br>**
 
@@ -102,7 +101,7 @@ Figure 1 shows the classes of the smart attendance system and the connections be
 
 **2.2.1 Profile Management<br>**
 
-Summary: This system is used by teachers, student and admin. Users who are students can login, register and exit from the system. Users who are teachers can login and logout from the system. In addition to this, admin can add teacher and update teacher status to the login system.
+Summary: This system is used by teachers, student and admin. Users who are students can login, register and exit from the system. Users who are teachers can login and logout from the system. In addition to this, admin can add teacher to the login system.
 
 Actor: Teachers, student, admin.
 
@@ -112,7 +111,6 @@ Basic Sequence:<br>
 ⦁	User who are student must register if s/he doesn’t have an account.<br>
 ⦁	User shall login to the mobile application or web application by entering his/her e-mail and password.<br>
 ⦁	Admin can add a teacher account from admin menu.<br>
-⦁	Admin can update a teacher account which is registered recently by changing teacher status from admin menu.<br>
 ⦁	User can logout from the mobile application or web application by selecting logout button.<br>
 Exception: Database connection can be failed.
 
@@ -124,14 +122,13 @@ Priority: High
 
 **2.2.2.1 Mobile Application Options Menu<br>**
 
-Summary: Student can select regular check-in or secure check-in. In addition, student can list attendance.
+Summary: Student can select check-in. In addition, student can list attendance.
 Actor: Student
 
 Precondition: Student must be logged in mobile application and have selected options button<br>
 
 Basic Sequence:<br>
-⦁	Student can regular check-in by selecting check-in button.<br>
-⦁	Student can secure check-in by selecting check-in button.<br>
+⦁	Student can check-in by selecting check-in button.<br>
 ⦁	Student can list your attendance by selecting list attendance button.<br>
 ⦁	Participant can logout from the mobile application by selecting logout button.<br>
 
@@ -172,7 +169,7 @@ Figure 2 Activity Diagram of Mobile Application
 ![ ](https://s14.postimg.org/e8h6uotbl/image.png)
            
 
-Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must register mobile applications and user can login and display menu. User can select options check-in or list attendance. If user select check-in, user has two options for check-in, regular check-in or secure check-in. However, user can check-in through iBeacon. Finally, user can logout. <br>
+Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must register mobile applications and user can login and display menu. User can select options check-in or list attendance. If user select check-in, user can check-in through iBeacon. Finally, user can logout. <br>
 
  
 Figure 3 shows activity diagram of web application. Firstly, user who are he or she can login the web application and display menu. User can select options add course or report attendance. Finally, user can logout.
@@ -206,7 +203,7 @@ Web application design include taking information system. Through this subsystem
 
 **3.1.4	Administrator Design<br>**
 
-Administrator Design include the system control module and the system update module. The system control module allows administrators to view errors via the error control module. In addition, the administrator gives the authority to add teachers to the system and update the teacher status through the teacher control module. The second subsystem of the system is the update module. The administrator can update the mobile application and web application via this module.
+Administrator Design include the system control module and the system update module. The system control module allows administrators to view errors via the error control module. In addition, the administrator gives the authority to add teachers to the system through the teacher control module. The second subsystem of the system is the update module. The administrator can update the mobile application and web application via this module.
 
 # 4.	REFERENCES
 
