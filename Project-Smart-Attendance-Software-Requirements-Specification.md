@@ -95,8 +95,7 @@ There are no external communications interface requirements.<br>
 * Login <br>
 * Register <br>
 * List Attendance <br>
-* Regular Check-in <br>
-* Secure Check-in <br>
+* Check-in <br>
 * Update Application<br> 
  
  
@@ -113,11 +112,8 @@ The operations that the student can perform are shown by the mobile application 
 2.Students should register to the mobile application. <br>
 3.Students should login to the mobile application. <br>
 3.1 If the password is invalid for the student name, student should re-login. <br>
-4. Students can two type of check-in. <br>
-4.1 Students can select regular or secure mode.<br> 
-4.2 If students select regular mode , students can check-in through notification. <br>
-4.3 If students select secure mode , students must sending photo for secure check-in.<br> 
-4.4 The students phones bluetooth’s should be open for check-in. <br>
+4. Students can check-in. <br>
+4.1 The students phones bluetooth’s should be open for check-in. <br>
 5.Students could  list their attendance. <br>
 6.Adminstrator could update mobile application. <br>
 6.1 If there is something wrong or the mobile application need update administrator could update mobile application.<br> 
@@ -130,14 +126,14 @@ The operations that the student can perform are shown by the mobile application 
 * Add Course <br>
 * Report Attendence <br>
 * Add Teacher <br>
-* Update Teacher Status <br>
+
  
 **Diagram :**<br>
  
  ![](https://i.hizliresim.com/o6Jnzm.jpg)
 _Figure 3 Web Application Use Case_<br><br>
 **Brief Description:** <br>
-The operations that the teacher can perform are shown by the web application use case.Teacher and adminstrator are able to use the following function: teachers can use Login , Add Course , Report Attendance and administrator can use Update Teacher Status , Add Teacher. <br>
+The operations that the teacher can perform are shown by the web application use case. Teacher and adminstrator are able to use the following function: teachers can use Login , Add Course , Report Attendance and administrator can Add Teacher. <br>
  
 **Initial Step by Step Description:**<br>
   
@@ -145,10 +141,8 @@ The operations that the teacher can perform are shown by the web application use
 1.1 If the password is invalid for the teacher name, teacher should re-login. <br>
 2. Teacher could add course through the web application.<br> 
 3. Teacher could report attendance through the web application. <br>
-4.Adminstrator could update teacher status. <br>
-4.1 If teacher give a lecture in that semester , adminstrator must change teacher status. <br>
-5.Administrator could add teacher on the system. <br>
-5.1 If a new teacher want to use the system , administrator must add teacher on the system. <br>
+4.Administrator could add teacher on the system. <br>
+4.1 If a new teacher want to use the system , administrator must add teacher on the system. <br>
  
  
 **3.3 Non Functional Requirements**<br>
