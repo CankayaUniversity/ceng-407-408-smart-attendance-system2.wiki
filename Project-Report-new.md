@@ -617,8 +617,11 @@ Düşük Enerjili Bluetooth, iBeacon, Web Uygulaması, Mobil Uygulama ,    <stro
     addition, the application is configured to recognize tags only within a
     specific range to avoid the detection of tags that are outside the class .
     <em>
+<br/>
+![](https://ibb.co/hMACmT)
+<br/>
         Fig.2. Flowchart showing the mode of operation of the student
-        attendance management
+        attendance management 
     </em>
     system
     <br/>
