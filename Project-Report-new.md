@@ -470,12 +470,15 @@
     project. This device communicates with students' smartphones. The mobile
     application on the smartphone detects that the student enters the lecture
     hall and records this information for follow-up. For registration to occur,
-    the student must have a certain amount of time in class coordinates. Then students
-    can check-in. According to the preferred option, the information of the students is sent to the web
+    the student must have a certain amount of time in class coordinates. After that students can check-in
+. According to the
+    preferred option, the information of the students is sent to the web
     application through database. The web application is designed for use by teachers. Teachers
     have the right to open lessons, delete lessons and access student
     absenteeism through web application. The system consists of three basic
     components: (1) iBeacon, (2) Web application, (3) iOS mobile application.
+
+
 </p>
 <p>
     <strong>Application Key words:</strong>
@@ -1364,31 +1367,7 @@ developing a specification for the transmission of IPv6 packets over BLE.    <st
     Product Scope
 </h2>
 <p>
-    Today, although technology is advancing day by day, traditional techniques
-    are being continued in some areas. This often leads to material and moral
-    negative consequences. Nowadays, most of universities students are required
-    to attend classes. However, in order to document this participation,
-    students usually sign every course they attend. In a further method, the
-    number of participants and the number of participants is determined by the
-    instructor who teaches. This situation causes both loss of time and leads
-    to some human errors. Therefore we developed a smart attendance system on
-    the grounds that a technology should be developed so that students and
-    instructors would not suffer from such situations. The basic building block
-    of this system is almost all of the smartphones available to students.
-    Secondly, the bluetooth low energy devices will be installed in the
-    classrooms. There are many types of these devices. However, for security
-    reasons, we chose the Ibeacon device, which we found to be successful in
-    terms of price and performance. This device will be placed in the
-    classroom. Students will check in to certify that they are there when they
-    enter the classrooms. It is enough for smart devices to have Bluetooth
-    turned on. Students will be able to certify their personal information
-    through their application in the course of their registration. In addition,
-    the teaching staff will be able to see the number of attendance at the
-    lectures and the information of the participating students whenever they
-    want. The lecturers will be able to add semester courses and view
-    attendance in classes by logging in to the web application through personal
-    information. We believe that the material and spiritual return of these
-    technologies to schools will be positive.
+    Today, although technology is advancing day by day, traditional techniques are being continued in some areas. This often leads to material and moral negative consequences. Nowadays, most of universities students are required to attend classes. However, in order to document this participation, students usually sign every course they attend. In a further method, the number of participants and the number of participants is determined by the instructor who teaches. This situation causes both loss of time and leads to some human errors. Therefore, we developed a smart attendance system on the grounds that a technology should be developed so that students and instructors would not suffer from such situations. The basic building block of this system is almost all of the smartphones available to students. Secondly, the Bluetooth low energy devices will be installed in the classrooms. There are many types of these devices. However, for security reasons, we chose the Ibeacon device, which we found to be successful in terms of price and performance. This device will be placed in the classroom. Students will check in to certify that they are there when they enter the classrooms. It is enough for smart devices to have Bluetooth turned on. Students will be able to certify their personal information through their application in the course of their registration. In addition, the teaching staff will be able to see the number of attendance at the lectures and the information of the participating students whenever they want. The lecturers will be able to add semester courses and view attendance in classes by logging in to the web application through personal information. We believe that the material and spiritual return of these technologies to schools will be positive.
 </p>
 <h2>
     <a name="_Toc503373527">3.1.3 </a>
@@ -1405,12 +1384,8 @@ developing a specification for the transmission of IPv6 packets over BLE.    <st
     2.1 Product Perspective
 </h2>
 <p>
-    The Smart attendance system can be thought of as a program that basically
-    detects the location. However, it is now known that many systems utilize
-    location determination. This and similar systems are used in many areas.
-    such as parking system or product location detection system. This idea has
-    been tried to be used in schools. Similar systems have been made with
-    diverse devices, but has not been achieved common use. <strong></strong>
+    The Smart attendance system can be thought of as a program that basically detects the location. However, it is now known that many systems utilize location determination. This and similar systems are used in many areas. such as parking system or product location detection system. This idea has been tried to be used in schools. Similar systems have been made with diverse devices, but has not been achieved common use. 
+ <strong></strong>
 </p>
 <h2>
     <a name="_Toc503373530">3.</a>
@@ -1436,59 +1411,52 @@ developing a specification for the transmission of IPv6 packets over BLE.    <st
 </p>
 <h2>
     <a name="_Toc503373531">3.</a>
-    2.2 User Characteristic
+    3.2.2 User Characteristic
+
 </h2>
 <h2>
     <a name="_Toc503373532">3.</a>
-    2.2.1 Students
+    3.2.2.1 Students
+
 </h2>
 <p>
-    2.2.1.1 Student must be a student at Cankaya University.
+    3.2.1.1.1 Student must be a student at Cankaya University.  
     <br/>
-    2.2.1.2 Student must take the related courses in the semester.
+    3.2.1.1.2 Student must take the related courses in the semester.  
     <br/>
-    2.2.1.3 Student must know how to use the mobile application.
+    3.2.1.1.3 Student must know how to use the mobile application.
 </p>
 <h2>
     <a name="_Toc503373533">3.</a>
     2.2.2 Teachers
 </h2>
 <p>
-    3.2.2.2.1Teacher must be a lecturer at Cankaya University.
+    3.2.2.2.1 Teacher must be a lecturer at Cankaya University.
     <br/>
-    2.2.2.2 Teacher must give the related courses in the semester.
+    3.2.2.2.2 Teacher must give the related courses in the semester.
     <br/>
-    2.2.2.3 Teacher must know how to use the web application.
+    3.2.2.2.3 Teacher must know how to use the web application. 
 </p>
 <h2>
     <a name="_Toc503373534">3.</a>
-    2.2.3 Administrator
+    3.2.2.3 Administrator
+
 </h2>
 <p>
-    2.2.3.1 Administrator must be employee at Cankaya University.
+    3.2.2.3.1 Administrator must be employee at Cankaya University. 
     <br/>
-    2.2.3.2 Administrator must have knowledge of software life cycle.
+   3.2.2.3.2 Administrator must have knowledge of software life cycle. 
     <br/>
-    2.2.3.3 Administrator must have knowledge of IOS.
+    3.2.2.3.3 Administrator must have knowledge of IOS. 
 </p>
 <h2>
     <a name="_Toc503373535">3.</a>
-    2.3 Product Functions
+   3.2.3 Product Functions
 </h2>
 <p>
     <br/>
-    The system is composed of three main components. The first component mobile
-    application is designed for the use of students. The students will register
-    for application and then login. Students will be able to access the
-    attendance list through the web application. The second component is web
-    application. Teachers can login to the system and then add the lessons they
-    have opened during the semester and make the necessary arrangements. In the
-    meantime, students and teachers can access the attendance list via web
-    application. The third component, the Ibeacon device, will send a signal to
-    the mobile application used by the students to determine the location. When
-    the student receives a signal from the mobile application Ibeacon the
-    document will be kept on the web application and will be available to both
-    the students and the teacher.
+   The system is composed of three main components. The first component mobile application is designed for the use of students. The students will login for application. Students will be able to access the attendance list through the mobile application. The second component is web application. Teachers can login to the system and then add the lessons they have opened during the semester and make the necessary arrangements. In the meantime, students and teachers can access the attendance list via web application. The third component, the iBeacon device, will send a signal to the mobile application used by the students to determine the location. When the student receives a signal from the mobile application iBeacon the document will be kept on the web application and will be available to both the students and the teacher. 
+
 </p>
 <p>
     <em>Figure 1 Components of System</em>
@@ -1549,17 +1517,12 @@ There are no external communications interface requirements.    <a name="_Toc503
     <li>
         Login
     </li>
+    
     <li>
-        Register
+        Report Attendance
     </li>
     <li>
-        List Attendance
-    </li>
-    <li>
-        Regular Check-in
-    </li>
-    <li>
-        Secure Check-in
+        Check-in
     </li>
     <li>
         Update Application
@@ -1573,41 +1536,25 @@ There are no external communications interface requirements.    <a name="_Toc503
     <br/>
     <strong>Brief Description:</strong>
     <br/>
-    The operations that the student can perform are shown by the mobile
-    application use case. Student and administrator are able to use the
-    following function: students can use Register , Login , Check-in , List
-    Attendance and administrator can use Update Mobile Application.
-</p>
+    TThe operations that the student can perform are shown by the mobile application use case. Student and administrator are able to use the following function: students can Login , Check-in , Report Attendance and Administrator can use Update Mobile Application. 
+
 <p>
     <strong>Initial Step by Step Description:</strong>
 </p>
 <p>
     1.Students should open mobile application.
     <br/>
-    2.Students should register to the mobile application.
+    2.Students should login to the mobile application. 
     <br/>
-    3.Students should login to the mobile application.
+    2.1 If the password is invalid for the student name, student should re-login. 
     <br/>
-    3.1 If the password is invalid for the student name, student should
-    re-login.
+    3. Students can do check-in. 
     <br/>
-    4. Students can two types of check-in.
+    4.Students could list their attendance.
     <br/>
-    4.1 Students can select regular or secure mode.
+    5.Adminstrator could update mobile application.
     <br/>
-    4.2 If students select regular mode, students can check-in through
-    notification.
-    <br/>
-    4.3 If students select secure mode, students must sending photo for secure
-    check-in.
-    <br/>
-    4.4 The students phones’s bluetooth devices should be open for check-in.
-    <br/>
-    5.Students could list their attendance.
-    <br/>
-    6.Adminstrator could update mobile application.
-    <br/>
-    6.1 If there is something wrong or the mobile application need update
+    5.1 If there is something wrong or the mobile application need update
     administrator could update mobile application.
 </p>
 <h2>
@@ -1950,10 +1897,8 @@ There are no external communications interface requirements.    <a name="_Toc503
     Profile Management
 </h2>
 <p>
-    Summary: This system is used by teachers, student and admin. Users who are
-    students can login, register and exit from the system. Users who are
-    teachers can login and logout from the system. In addition to this, admin
-    can add teacher and update teacher status to the login system.
+    Summary: This system is used by teachers, student and admin. Users who are students can login and exit from the system. Users who are teachers can login and logout from the system. In addition to this, admin can add teacher and update teacher status to the login system.
+
 </p>
 <p>
     Actor: Teachers, student, admin.
@@ -1963,8 +1908,6 @@ There are no external communications interface requirements.    <a name="_Toc503
 </p>
 <p>
     Basic Sequence:
-    <br/>
-    ⦁ User who are student must register if s/he doesn’t have an account.
     <br/>
     ⦁ User shall login to the mobile application or web application by entering
     his/her e-mail and password.
@@ -1996,8 +1939,8 @@ There are no external communications interface requirements.    <a name="_Toc503
     Mobile Application Options Menu
 </h2>
 <p>
-    Summary: Student can select regular check-in or secure check-in. In
-    addition, student can list attendance. Actor: Student
+    Summary: Student can select check-in. In addition, student can list attendance. Actor: Student
+
 </p>
 <p>
     Precondition: Student must be logged in mobile application and have
@@ -2006,9 +1949,7 @@ There are no external communications interface requirements.    <a name="_Toc503
 <p>
     Basic Sequence:
     <br/>
-    ⦁ Student can regular check-in by selecting check-in button.
-    <br/>
-    ⦁ Student can secure check-in by selecting check-in button.
+    ⦁ Student can check-in by selecting check-in button.
     <br/>
     ⦁ Student can list your attendance by selecting list attendance button.
     <br/>
@@ -2069,12 +2010,8 @@ There are no external communications interface requirements.    <a name="_Toc503
     <em>Figure 3 Activity Diagram of Web Application</em>
 </p>
 <p>
-    Figure 2 shows activity diagram of mobile applications. Firstly, user who
-    are he or she must register mobile applications and user can login and
-    display menu. User can select options check-in or list attendance. If user
-    select check-in, user has two options for check-in, regular check-in or
-    secure check-in. However, user can check-in through iBeacon. Finally, user
-    can logout.
+   Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must register mobile applications and user can login and display menu. However, user can check-in through iBeacon. Finally, user can logout. 
+
 </p>
 <p>
     Figure 3 shows activity diagram of web application. Firstly, user who are
