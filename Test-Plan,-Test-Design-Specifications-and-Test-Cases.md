@@ -185,23 +185,58 @@ The participant can display list of attendance table through list attendance but
 5.2.2 Test Cases<br>
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.09.png)
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.21.png)
-
-6.Detailed Test Cases <br>
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.30.png)
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.39.png)
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.46.png)
+
+6.Detailed Test Cases <br/>
+6.2.1 MA.LG.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.27.27.png)
+
+6.2.2 MA.LG.02
+
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.27.38.png)
-![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.03.png)
+
+6.2.3 MA.DSP.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.12.png)
+
+6.2.4 MA.CHK.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.21.png)
+
+6.7 MA.LST.016.8 MA.LGT.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.31.png)
+
+6.8 MA.LGT.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.38.png)
+
+6.9 WA.LG.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.47.png)
+
+6.10 WA.LG.02
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.58.png)
+
+6.11 WA.DSP.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.07.png)
+
+6.12 WA.ADD.016.13 WA.RPR.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.16.png)
+
+6.13 WA.RPR.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.30.png)
+
+6.14 WA.LGT.01
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.36.png)
 
 
@@ -210,6 +245,5 @@ The participant can display list of attendance table through list attendance but
 
 
  
-
 
 
