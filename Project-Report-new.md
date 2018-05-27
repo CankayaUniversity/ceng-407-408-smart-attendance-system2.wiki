@@ -1520,7 +1520,6 @@ There are no external communications interface requirements.    <a name="_Toc503
     <li>
         Login
     </li>
-    
     <li>
         Report Attendance
     </li>
