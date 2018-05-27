@@ -1705,7 +1705,7 @@ There are no external communications interface requirements.    <a name="_Toc503
     3.3.6 Security Requirements
 </h2>
 <p>
-    Mobile application users will be registered on the system with personal
+    Mobile application users will be login on the system with personal
     information. This information will be closed to end users. The hashing
     method will also be used when user passwords are stored. In addition, the
     Ibeacon device will interact with phones in one direction. This means that
@@ -2013,7 +2013,7 @@ There are no external communications interface requirements.    <a name="_Toc503
     <em>Figure 3 Activity Diagram of Web Application</em>
 </p>
 <p>
-   Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must register mobile applications and user can login and display menu. However, user can check-in through iBeacon. Finally, user can logout. 
+   Figure 2 shows activity diagram of mobile applications. Firstly, user who are he or she must login mobile applications and display menu. However, user can check-in through iBeacon. Finally, user can logout. 
 
 </p>
 <p>
