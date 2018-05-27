@@ -618,14 +618,20 @@ Düşük Enerjili Bluetooth, iBeacon, Web Uygulaması, Mobil Uygulama ,    <stro
     specific range to avoid the detection of tags that are outside the class .
     <em>
 <br/>
-![](https://ibb.co/hMACmT)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim1.png)
+
 <br/>
         Fig.2. Flowchart showing the mode of operation of the student
         attendance management 
     </em>
     system
     <br/>
-    <em>Fig.3. Depiction of Bluetooth Smart system operation</em>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim2.png)
+
+</br>
+    <em> Fig.3. Depiction of Bluetooth Smart system operation </em>
 </p>
 <h1>
     <a name="_Toc503373495">1.2.1.2</a>
@@ -693,18 +699,19 @@ Düşük Enerjili Bluetooth, iBeacon, Web Uygulaması, Mobil Uygulama ,    <stro
     the SITA Common-Use Beacon Registry to provide industry with a single point
     of contact for common-use beacons used at every airport in the world," he
     said. "It allows airports to control and share metadata - the exact
-    location, including gate, terminal, and so on
-</p>
-<ul type="disc">
-    <li>
-        with airlines and other partners, and allow passengers to get accurate
+    location, including gate, terminal, and so on with airlines and other partners, and allow passengers to get accurate
         and relevant information."
-        <br/>
-        <em>Fig.4.Beacon common use registry</em>
-        <br/>
-        <br/>
-    </li>
-</ul>
+</p>
+    
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim3.png)
+
+</br>
+    <em> Fig.4.Beacon common use registry </em>
+</p>
+
+        
+   
 <h1>
     <a name="_Toc503373498">1.2.3</a>
     Patient Tracking System
@@ -725,10 +732,12 @@ Düşük Enerjili Bluetooth, iBeacon, Web Uygulaması, Mobil Uygulama ,    <stro
     the computer will be notified and if the doctor is below or above the
     critical values will know.
     <br/>
-    <em>Fig.5. Patient Tracking System</em>
-    <br/>
-    <br/>
-    <strong></strong>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim4.png)
+
+    
+ </br>
+    <em> Fig.5. Patient Tracking System </em>
 </p>
 <h1>
     <a name="_Toc503373499">1.</a>
@@ -1161,6 +1170,10 @@ developing a specification for the transmission of IPv6 packets over BLE.    <st
     India has been working hard on projects ranging from gaming software, event
     organizers, media players, image editing programs to go-karting and more.
     <br/>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim5.png)
+
+<br/>
     <strong>Fig.1. Four core features of the android platform</strong>
 </p>
 <h2>
@@ -1376,6 +1389,8 @@ developing a specification for the transmission of IPv6 packets over BLE.    <st
     <a name="_Toc503373527">3.1.3 </a>
     Glossary
 </h2>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim6.png)
 <div>
     <p>
         <a name="_Toc503373528"><strong>3.2 Overall Description</strong></a>
@@ -1461,6 +1476,8 @@ developing a specification for the transmission of IPv6 packets over BLE.    <st
    The system is composed of three main components. The first component mobile application is designed for the use of students. The students will login for application. Students will be able to access the attendance list through the mobile application. The second component is web application. Teachers can login to the system and then add the lessons they have opened during the semester and make the necessary arrangements. In the meantime, students and teachers can access the attendance list via web application. The third component, the iBeacon device, will send a signal to the mobile application used by the students to determine the location. When the student receives a signal from the mobile application iBeacon the document will be kept on the web application and will be available to both the students and the teacher. 
 
 </p>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim7.png)
 <p>
     <em>Figure 1 Components of System</em>
 </p>
@@ -1533,6 +1550,8 @@ There are no external communications interface requirements.    <a name="_Toc503
 <p>
     <strong>Diagram :</strong>
     <br/>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim8.png)
     <em>Figure 2 Mobile Application Use Case</em>
     <br/>
     <br/>
@@ -1589,6 +1608,8 @@ There are no external communications interface requirements.    <a name="_Toc503
 <p>
     <em></em>
 </p>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim9.png)
 <p>
     <em>Figure 3 Web Application Use Case</em>
     <br/>
@@ -1802,6 +1823,9 @@ There are no external communications interface requirements.    <a name="_Toc503
     <u>.1.3 </u>
     Glossary
 </h2>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim10.png)
+
 <p>
     <strong>
         <br/>
@@ -1866,6 +1890,9 @@ There are no external communications interface requirements.    <a name="_Toc503
     <u>.2.1.1 </u>
     Class Diagram
 </h2>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim11.png)
+
 <p>
     <strong> </strong>
 </p>
@@ -2005,9 +2032,15 @@ There are no external communications interface requirements.    <a name="_Toc503
     <u>.2.3</u>
     Activity Diagram
 </h2>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim12.png)
+
 <p>
     <em>Figure 2 Activity Diagram of Mobile Application</em>
 </p>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim13.png)
+
 <p>
     <em>Figure 3 Activity Diagram of Web Application</em>
 </p>
@@ -2026,6 +2059,9 @@ There are no external communications interface requirements.    <a name="_Toc503
         <strong></strong>
     </p>
 </div>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Resim14.png)
+
 <p>
     <em>Figure 4 Project Components of Attendance System</em>
 </p>
