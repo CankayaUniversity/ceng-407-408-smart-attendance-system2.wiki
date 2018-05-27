@@ -65,6 +65,9 @@ Table of Contents <br>
 	
 	 
 1.	INTRODUCTION<br>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.21.00.png)
+
 1.1	Version Control<br>
 
 Version No	Description of Changes	Date<br>
@@ -78,11 +81,9 @@ This document encapsulates the test plan of the use cases, test design specifica
 
 1.4	Terminology<br>
 
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.21.13.png)
 
-Acronym	Definition<br>
-MA	Mobile Application <br>
-WA	Web Application<br>
-iBeacon	Bluetooth low energy devices<br>
+<br>
 
 
 
@@ -153,8 +154,14 @@ The participant can logout the mobile application through logout button.<br>
 
 
 5.1.2 Test Cases<br>
-<a href="https://hizliresim.com/nOaVAg"><img src="https://i.hizliresim.com/nOaVAg.jpg"></a>
-<a href="https://hizliresim.com/qGa1lD"><img src="https://i.hizliresim.com/qGa1lD.jpg"></a>
+
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.21.57.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.22.09.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.22.21.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.22.30.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.22.40.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.22.48.png)
+
 
 
 
@@ -176,19 +183,26 @@ The participant can display list of attendance table through list attendance but
 
  
 5.2.2 Test Cases<br>
-<a href="https://hizliresim.com/Z9agJZ"><img src="https://i.hizliresim.com/Z9agJZ.jpg"></a>
-<a href="https://hizliresim.com/EPBn6A"><img src="https://i.hizliresim.com/EPBn6A.jpg"></a>
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.09.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.21.png)
 
 6.Detailed Test Cases <br>
-<a href="https://hizliresim.com/76pEX5"><img src="https://i.hizliresim.com/76pEX5.jpg"></a>
-<a href="https://hizliresim.com/EPBnRg"><img src="https://i.hizliresim.com/EPBnRg.jpg"></a>
-<a href="https://hizliresim.com/A1vQ50"><img src="https://i.hizliresim.com/A1vQ50.jpg"></a>
-<a href="https://hizliresim.com/Rn4Lo1"><img src="https://i.hizliresim.com/Rn4Lo1.jpg"></a>
-<a href="https://hizliresim.com/oOaPrm"><img src="https://i.hizliresim.com/oOaPrm.jpg"></a>
-<a href="https://hizliresim.com/A1vQJL"><img src="https://i.hizliresim.com/A1vQJL.jpg"></a>
-<a href="https://hizliresim.com/Rn4L3R"><img src="https://i.hizliresim.com/Rn4L3R.jpg"></a>
-<a href="https://hizliresim.com/2JRmZA"><img src="https://i.hizliresim.com/2JRmZA.jpg"></a>
-<a href="https://hizliresim.com/oOaPE9"><img src="https://i.hizliresim.com/oOaPE9.jpg"></a>
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.30.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.39.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.23.46.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.27.27.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.27.38.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.03.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.12.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.21.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.31.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.38.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.47.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.28.58.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.07.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.16.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.30.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-smart-attendance-system2/blob/master/images/Ekran%20Resmi%202018-05-27%2021.29.36.png)
 
 
 
